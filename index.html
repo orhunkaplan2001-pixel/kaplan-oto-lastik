@@ -18,21 +18,16 @@
        GOOGLE ANALYTICS 4 (GA4) & GOOGLE ADS ETİKET ALANI (ADIM 3 & 4)
        Adım 3'te 'G-XXXXXXXXXX' yerine kendi GA4 Ölçüm Kimliğinizi yazın.
        ===================================================================== -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5F15GKGWP2"></script>
   <script>
     window.KAPLAN_ANALYTICS_CONFIG = {
-      gaMeasurementId: 'G-XXXXXXXXXX', // Adım 3'te güncellenecek
+      gaMeasurementId: 'G-5F15GKGWP2',
       adsConversionId: 'AW-XXXXXXXXXX' // Adım 4'te güncellenecek
     };
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-    if (window.KAPLAN_ANALYTICS_CONFIG.gaMeasurementId !== 'G-XXXXXXXXXX') {
-      var gaScript = document.createElement('script');
-      gaScript.async = true;
-      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.KAPLAN_ANALYTICS_CONFIG.gaMeasurementId;
-      document.head.appendChild(gaScript);
-      gtag('config', window.KAPLAN_ANALYTICS_CONFIG.gaMeasurementId);
-    }
+    gtag('config', 'G-5F15GKGWP2');
   </script>
 
   <!-- Tailwind CSS & Google Fonts (Inter) & Lucide Icons -->
@@ -130,9 +125,9 @@
 
       <!-- Sağ Aksiyonlar -->
       <div class="flex items-center gap-2.5">
-        <a href="tel:+903125550190" id="nav-phone-btn" class="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white px-3 py-2 rounded-lg border border-slate-700 hover:border-slate-500 transition-colors">
+        <a href="tel:+905309189824" id="nav-phone-btn" class="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white px-3 py-2 rounded-lg border border-slate-700 hover:border-slate-500 transition-colors">
           <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span>0312 555 01 90</span>
+          <span>0530 918 98 24</span>
         </a>
         <a href="#randevu" id="nav-cta-btn" class="inline-flex items-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-amber-500/20 transition-all">
           <i data-lucide="calendar-check" class="w-4 h-4"></i>
@@ -533,7 +528,7 @@
               </div>
               <div class="flex items-center gap-2.5">
                 <i data-lucide="phone-call" class="w-4 h-4 text-amber-400 shrink-0"></i>
-                <span>0312 555 01 90 · orhunkaplan2001@gmail.com</span>
+                <span>0530 918 98 24 · orhunkaplan2001@gmail.com</span>
               </div>
             </div>
           </div>
@@ -693,7 +688,7 @@
           <div class="font-bold text-white text-sm mb-3">İletişim &amp; Konum</div>
           <ul class="space-y-2 text-xs text-slate-400">
             <li>Şaşmaz Oto Sanayi Sitesi, 2554. Cd. No:18, Etimesgut / Ankara</li>
-            <li>Telefon: <a href="tel:+903125550190" class="text-amber-400 hover:underline">0312 555 01 90</a></li>
+            <li>Telefon: <a href="tel:+905309189824" class="text-amber-400 hover:underline">0530 918 98 24</a></li>
             <li>E-posta: <a href="mailto:orhunkaplan2001@gmail.com" class="text-amber-400 hover:underline">orhunkaplan2001@gmail.com</a></li>
           </ul>
         </div>
